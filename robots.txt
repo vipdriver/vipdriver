@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://www.nexa-conseil.fr/sitemap.xml
